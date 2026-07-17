@@ -1,0 +1,27 @@
+# Python
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+node_modules/
+
+# Environment
+.env
+
+# VS Code
+.vscode/
+
+# Uploads
+backend/app/uploads/
+
+# ML Models
+backend/app/trained_models/
+
+# Reports
+backend/app/reports/
+
+# Logs
+*.log
